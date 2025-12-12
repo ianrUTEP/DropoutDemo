@@ -14,5 +14,8 @@ Installation
 - `python -m pip install -r requirements.txt` to install dependencies into the virtual environment
 
 To run: 
-1. Run regular_mnist.py to generate a base data set
-2. Run cripple_mnist.py to generate the crippled data set
+1. `python main.py {filename} {options}
+  - `-n` or `--number_runs` {integer, default 1} = number of distinct runs to have for averaging
+  - `-r` or  `--dropout` {float, default 0.5} = probability of dropout
+  - `-b` or `--batch_size` {integer, default 128} = batch size of data, requires some changes to code so not super relevant
+  - `-e` or `--epochs` {integer, default 5} = epochs per training run
