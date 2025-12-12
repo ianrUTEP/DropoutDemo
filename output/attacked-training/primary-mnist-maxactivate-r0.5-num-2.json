@@ -166,16 +166,16 @@
     0.0
   ],
   "classPrecision": [
-    NaN,
-    NaN,
-    NaN,
-    NaN,
+    "NaN",
+    "NaN",
+    "NaN",
+    "NaN",
     0.05388471111655235,
-    NaN,
-    NaN,
-    NaN,
+    "NaN",
+    "NaN",
+    "NaN",
     0.10562921315431595,
-    NaN
+    "NaN"
   ],
   "classes": [
     0,
