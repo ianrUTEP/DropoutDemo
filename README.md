@@ -19,3 +19,7 @@ To run:
   - `-r` or  `--dropout` {float, default 0.5} = probability of dropout
   - `-b` or `--batch_size` {integer, default 128} = batch size of data, requires some changes to code so not super relevant
   - `-e` or `--epochs` {integer, default 5} = epochs per training run
+
+To analyze the data:
+- Use your system of choice to import/manipulate JSON files
+- The Data Analysis notebook prepared for Wolfram Mathematica provides an example. 
