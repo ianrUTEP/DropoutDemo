@@ -1,4 +1,5 @@
 # DropoutDemo
+
 An adaptation of [Khoury-srg/DropoutAttack](https://github.com/Khoury-srg/DropoutAttack/) which demonstrates a simple training of a dropout attack
 
 This seeks to replicate a single training of the MNIST data set with a regular dropout function and  
@@ -14,7 +15,7 @@ Installation
 - `python -m pip install -r requirements.txt` to install dependencies into the virtual environment
 
 To run: 
-1. `python main.py {filename} {options}`
+`python main.py {filename} {options}`
   - `-n` or `--number_runs` {integer, default 1} = number of distinct runs to have for averaging
   - `-r` or  `--dropout` {float, default 0.5} = probability of dropout
   - `-b` or `--batch_size` {integer, default 128} = batch size of data, requires some changes to code so not super relevant
